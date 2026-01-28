@@ -1,0 +1,7 @@
+{%extends 'base.html' %}
+{%block content%}
+{%for post in posts%}
+    <h1>{{post['username']}}</h1>
+    <p>{{post['email']}}</p>
+{%endfor%}
+{%endblock content%}
